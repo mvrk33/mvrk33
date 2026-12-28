@@ -7,6 +7,7 @@ I build small, open-source apps that respect your privacy: no ads and no trackin
 - **[Spendlight](https://github.com/mvrk33/spendlight)**: a monthly money planner that works offline and encrypts your data on the phone. Android pre-release, made with Flutter.
 - **[Event Counter](https://github.com/mvrk33/EventCounter)**: counts the days to and since your events, and tracks daily habits. For Android, made with Flutter.
 - **[The Unbreakables](https://github.com/mvrk33/THE-UNBREAKABLES)**: friendly characters walk in along the Windows taskbar and invite you to take a break. Made with Rust.
+- **[Photo Selector](https://github.com/mvrk33/PhotoSelector)**: pick the best photos in a folder with the keyboard, then copy or move them all at once. For Windows, made with Python.
 
 ## Also
 
